@@ -3,7 +3,6 @@ package br.com.luanlana;
 import java.io.IOException;
 import java.net.ServerSocket;
 import java.net.Socket;
-import br.com.luanlana.ClientHandler;
 
 public class ChatServer {
 
